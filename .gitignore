@@ -1,0 +1,5 @@
+__pycache__/
+*.db
+data/raw_sales.csv
+data/clean_sales.csv
+outputs/*.csv
